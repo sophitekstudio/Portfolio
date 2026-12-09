@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<!--
+  Portfolio d'architecture
+  Auteur : Japhet Arcade Sophiano ASSOGBA
+  Studio : Sophitek Studio
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japhet Arcade Sophiano ASSOGBA — Portfolio</title>
+<meta name="author" content="Japhet Arcade Sophiano ASSOGBA — Sophitek Studio">
+<meta name="description" content="Portfolio de Japhet Arcade Sophiano ASSOGBA, dessinateur projeteur en bâtiment et étudiant en architecture et urbanisme (ENSTP, UNSTIM Abomey). Plans, rendus 3D et projets d'architecture au Bénin.">
+<meta name="theme-color" content="#d4eeff">
+<meta property="og:title" content="Japhet Arcade Sophiano ASSOGBA — Portfolio d'architecture">
+<meta property="og:description" content="Plans, rendus 3D et projets d'architecture. Dessinateur projeteur en bâtiment, Bohicon (Bénin).">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky:#cfeaff;
+    --sky-soft:#eaf6ff;
+    --sky-mid:#8fd0fb;
+    --sky-deep:#4fb2f0;
+    --white:#ffffff;
+    --pink:#ffd9e8;
+    --pink-deep:#f7a9c9;
+    --yellow:#fff4c2;
+    --yellow-deep:#f7de7a;
+    --ink:#38476a;
+    --muted:#74839f;
+    --line:rgba(79,178,240,.22);
+    --shadow:0 10px 30px rgba(79,178,240,.18);
+    --shadow-lg:0 18px 44px rgba(79,178,240,.26);
+    --radius:22px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,#d4eeff 0%,#eef8ff 38%,#ffffff 100%);
+    background-attachment:fixed;
+    line-height:1.6;
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  body::before,body::after{
+    content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none
+  }
+  body::before{width:340px;height:340px;background:var(--pink);top:-90px;right:-80px}
+  body::after{width:300px;height:300px;background:var(--yellow);bottom:-80px;left:-80px}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+
+  /* ---------- Navigation ---------- */
+  header.top{
+    position:sticky;top:0;z-index:30;
+    background:rgba(255,255,255,.72);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-weight:600;font-size:1.05rem}
+  .brand .dot{
+    width:36px;height:36px;border-radius:50%;
+    background:linear-gradient(135deg,var(--sky-mid),var(--pink-deep));
+    display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;letter-spacing:.5px
+  }
+  .nav ul{display:flex;gap:6px;list-style:none}
+  .nav ul a{padding:8px 14px;border-radius:999px;font-size:.9rem;color:var(--muted);transition:.2s}
+  .nav ul a:hover{background:var(--sky-soft);color:var(--ink)}
+  @media(max-width:520px){.brand span.long{display:none}.nav ul a{padding:8px 10px;font-size:.84rem}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:56px 0 34px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+  .eyebrow{
+    display:inline-block;padding:6px 14px;border-radius:999px;
+    background:var(--yellow);color:#8a6d00;font-size:.78rem;font-weight:500;letter-spacing:.4px;margin-bottom:16px
+  }
+  h1{
+    font-family:'Playfair Display',serif;font-weight:700;
+    font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.12;margin-bottom:14px;color:#2f3f63
+  }
+  h1 em{font-style:normal;background:linear-gradient(120deg,var(--sky-deep),var(--pink-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .role{font-size:1.05rem;font-weight:500;margin-bottom:6px}
+  .school{color:var(--muted);font-size:.95rem;margin-bottom:4px}
+  .where{color:var(--muted);font-size:.9rem;margin-bottom:26px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;
+    font-weight:500;font-size:.95rem;transition:.2s;border:0;cursor:pointer;font-family:inherit
+  }
+  .btn.primary{background:linear-gradient(135deg,var(--sky-mid),var(--sky-deep));color:#fff;box-shadow:var(--shadow)}
+  .btn.primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+  .btn.soft{background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+  .btn.soft:hover{transform:translateY(-2px);background:var(--pink)}
+  .btn svg{width:18px;height:18px;flex:none}
+
+  .portrait{position:relative;justify-self:center;width:min(330px,78vw);aspect-ratio:1}
+  .portrait::before{
+    content:"";position:absolute;inset:-14px;border-radius:50%;
+    background:conic-gradient(from 200deg,var(--sky-mid),var(--pink-deep),var(--yellow-deep),var(--sky-mid));
+    opacity:.75;filter:blur(2px)
+  }
+  .portrait .ph{
+    position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;
+    border:7px solid #fff;box-shadow:var(--shadow-lg);background:var(--sky-soft);
+    display:grid;place-items:center
+  }
+  .portrait img{width:100%;height:100%;object-fit:cover}
+  .portrait .initials{font-family:'Playfair Display',serif;font-size:4.2rem;color:var(--sky-deep);font-weight:700}
+  @media(max-width:800px){
+    .hero{padding-top:34px}
+    .hero-grid{grid-template-columns:1fr;text-align:center}
+    .portrait{order:-1}
+    .btns{justify-content:center}
+  }
+
+  /* ---------- Sections ---------- */
+  section{padding:38px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+  h2{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,3.4vw,2.1rem);color:#2f3f63}
+  h2 small{display:block;font-family:'Poppins',sans-serif;font-size:.82rem;font-weight:400;color:var(--muted);margin-top:2px}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.85);
+    color:var(--muted);font:500 .85rem 'Poppins',sans-serif;cursor:pointer;transition:.2s
+  }
+  .chip:hover{background:var(--sky-soft);color:var(--ink)}
+  .chip.on{background:linear-gradient(135deg,var(--sky-mid),var(--sky-deep));color:#fff;border-color:transparent;box-shadow:var(--shadow)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+  .grid.big{grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+  .card{
+    position:relative;border-radius:var(--radius);overflow:hidden;background:#fff;
+    box-shadow:var(--shadow);cursor:pointer;aspect-ratio:4/3;
+    transition:transform .25s,box-shadow .25s;
+    opacity:0;transform:translateY(14px)
+  }
+  .card.in{opacity:1;transform:none;transition:opacity .5s,transform .5s,box-shadow .25s}
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+  .card img.thumb{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover img.thumb{transform:scale(1.05)}
+  .card .pdfcard{
+    width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+    background:linear-gradient(135deg,var(--sky-soft),var(--pink));color:var(--ink)
+  }
+  .card .pdfcard svg{width:46px;height:46px;color:var(--sky-deep)}
+  .card .pdfcard b{font-size:.8rem;letter-spacing:1.5px;color:var(--muted)}
+  .card .tag{
+    position:absolute;top:12px;left:12px;display:flex;gap:6px;z-index:2
+  }
+  .badge{
+    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.9rem;
+    background:rgba(255,255,255,.92);box-shadow:0 4px 12px rgba(0,0,0,.08)
+  }
+  .badge.pdf{width:auto;padding:0 10px;border-radius:999px;font-size:.7rem;font-weight:600;letter-spacing:1px;color:var(--sky-deep)}
+  .card .cap{
+    position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;
+    background:linear-gradient(0deg,rgba(255,255,255,.96) 35%,rgba(255,255,255,0));
+  }
+  .card .cap strong{display:block;font-weight:600;font-size:.95rem;line-height:1.3}
+  .card .cap span{display:block;color:var(--muted);font-size:.78rem}
+
+  .empty{
+    text-align:center;padding:48px 20px;border-radius:var(--radius);
+    background:rgba(255,255,255,.75);color:var(--muted);box-shadow:var(--shadow)
+  }
+  .empty .big{font-size:2rem;margin-bottom:6px}
+
+  /* ---------- Contact ---------- */
+  .contact{
+    background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,244,194,.55));
+    border-radius:28px;padding:34px 26px;box-shadow:var(--shadow);text-align:center
+  }
+  .contact p{color:var(--muted);margin:6px auto 22px;max-width:520px}
+  .contact .btns{justify-content:center}
+
+  /* ---------- Pied de page ---------- */
+  footer{padding:34px 0 40px;text-align:center;color:var(--muted);font-size:.82rem}
+  footer .sig{opacity:.55;font-size:.7rem;margin-top:6px;letter-spacing:.3px}
+  footer .sig a{color:inherit;border-bottom:1px dotted currentColor}
+  footer .sig a:hover{opacity:1;color:var(--sky-deep)}
+
+  /* ---------- Visionneuse ---------- */
+  .lb{
+    position:fixed;inset:0;z-index:100;display:none;
+    background:rgba(234,246,255,.94);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    flex-direction:column
+  }
+  .lb.open{display:flex}
+  .lb-bar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;gap:10px}
+  .lb-count{font-size:.85rem;color:var(--muted)}
+  .lb-btn{
+    width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);cursor:pointer;
+    box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.2rem;transition:.2s;flex:none
+  }
+  .lb-btn:hover{background:var(--pink)}
+  .lb-body{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 10px}
+  .lb-stage{flex:1;min-width:0;height:100%;display:flex;align-items:center;justify-content:center}
+  .lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:14px;box-shadow:var(--shadow-lg);background:#fff}
+  .lb-stage iframe{width:100%;height:100%;border:0;border-radius:14px;background:#fff;box-shadow:var(--shadow-lg)}
+  .lb-foot{padding:14px 20px 22px;text-align:center;max-height:32vh;overflow:auto}
+  .lb-foot h3{font-family:'Playfair Display',serif;font-size:1.25rem;color:#2f3f63}
+  .lb-foot .meta{color:var(--muted);font-size:.85rem;margin-top:2px}
+  .lb-foot p.desc{max-width:680px;margin:8px auto 0;font-size:.92rem}
+  .lb-foot .btn{margin-top:12px;padding:10px 18px;font-size:.88rem}
+  @media(max-width:640px){.lb-nav{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#haut" aria-label="Accueil">
+      <span class="dot">JA</span><span class="long">Japhet A. S. ASSOGBA</span>
+    </a>
+    <ul>
+      <li><a href="#alaune" id="nav-alaune" hidden>À la une</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="haut">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Portfolio d'architecture</span>
+        <h1>Japhet Arcade<br><em>Sophiano ASSOGBA</em></h1>
+        <p class="role">Dessinateur Projeteur en Bâtiment</p>
+        <p class="school">Étudiant en Architecture et Urbanisme — ENSTP, UNSTIM Abomey</p>
+        <p class="where">Bohicon · Abomey, Bénin</p>
+        <div class="btns">
+          <a class="btn primary" href="#projets">Voir les projets</a>
+          <a class="btn soft" href="#contact">Me contacter</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="ph" id="portrait"><span class="initials">JA</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="alaune" class="wrap" hidden>
+    <div class="sec-head"><h2>À la une<small>Mes projets mis en avant</small></h2></div>
+    <div class="grid big" id="featured"></div>
+  </section>
+
+  <section id="projets" class="wrap">
+    <div class="sec-head">
+      <h2>Projets<small id="count"></small></h2>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <div class="big">🏡</div>
+      <div id="empty-text">Les projets arrivent très bientôt.</div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <div class="contact">
+      <h2>Un projet en tête ?</h2>
+      <p>Plans, rendus 3D, conception de bâtiments : écrivez-moi, je réponds avec plaisir.</p>
+      <div class="btns">
+        <a class="btn primary" id="wa" href="https://wa.me/2290155627866" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M9 9.2c.3 2.2 2.4 4.3 4.7 4.8l1.3-1.3-1.9-1-.8.7a3.3 3.3 0 0 1-1.7-1.7l.7-.8-1-1.9Z"/></svg>
+          WhatsApp · 01 55 62 78 66
+        </a>
+        <a class="btn soft" href="mailto:japhetassogba7@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+          japhetassogba7@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="year">2026</span> Japhet Arcade Sophiano ASSOGBA · Tous droits réservés</div>
+    <div class="sig"><a href="https://sophitekstudio.github.io/sophitek-vitrine" target="_blank" rel="noopener">Sophitek Studio</a></div>
+  </div>
+</footer>
+
+<!-- Visionneuse -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visionneuse">
+  <div class="lb-bar">
+    <span class="lb-count" id="lb-count"></span>
+    <button class="lb-btn" id="lb-close" aria-label="Fermer">✕</button>
+  </div>
+  <div class="lb-body">
+    <button class="lb-btn lb-nav" id="lb-prev" aria-label="Précédent">‹</button>
+    <div class="lb-stage" id="lb-stage"></div>
+    <button class="lb-btn lb-nav" id="lb-next" aria-label="Suivant">›</button>
+  </div>
+  <div class="lb-foot" id="lb-foot"></div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  function el(tag, attrs){
+    var e = document.createElement(tag);
+    attrs = attrs || {};
+    Object.keys(attrs).forEach(function(k){
+      var v = attrs[k];
+      if (v === null || v === undefined || v === false) return;
+      if (k === "class") e.className = v;
+      else if (k === "text") e.textContent = v;
+      else if (k.indexOf("on") === 0) e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v);
+    });
+    for (var i = 2; i < arguments.length; i++){
+      var c = arguments[i];
+      if (c === null || c === undefined) continue;
+      e.append(c.nodeType ? c : document.createTextNode(c));
+    }
+    return e;
+  }
+  var PDF_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 14h6M9 17h4"/></svg>';
+
+  $("#year").textContent = new Date().getFullYear();
+
+  var state = { all: [], filter: "all", list: [], idx: 0 };
+
+  function url(p){ return p ? encodeURI(p) : ""; }
+  function meta(p){ return [p.type, p.place, p.year].filter(Boolean).join(" · "); }
+
+  function load(){
+    fetch("data/projects.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function(r){ if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(init)
+      .catch(function(){ init({ projects: [] }); });
+  }
+
+  function init(data){
+    var prof = data.profile;
+    if (prof && prof.photo){
+      var box = $("#portrait");
+      box.textContent = "";
+      box.append(el("img", { src: url(prof.photo) + (prof.v ? "?v=" + encodeURIComponent(prof.v) : ""), alt: "Portrait de Japhet Arcade Sophiano ASSOGBA" }));
+    }
+    state.all = (data.projects || []).filter(function(p){ return p && p.file; });
+    var feat = state.all.filter(function(p){ return p.featured; });
+    if (feat.length){
+      $("#alaune").hidden = false;
+      $("#nav-alaune").hidden = false;
+      var fg = $("#featured");
+      feat.forEach(function(p, i){ fg.append(card(p, feat, i)); });
+    }
+    buildChips();
+    render();
+    observe();
+  }
+
+  function buildChips(){
+    var chips = $("#chips");
+    chips.textContent = "";
+    if (!state.all.length) return;
+    var cats = [];
+    state.all.forEach(function(p){
+      var c = p.category || "Autres";
+      if (cats.indexOf(c) < 0) cats.push(c);
+    });
+    var items = [{ k: "all", t: "Tous" }];
+    if (state.all.some(function(p){ return p.favorite; })) items.push({ k: "fav", t: "⭐ Favoris" });
+    if (cats.length > 1 || cats[0] !== "Autres") cats.forEach(function(c){ items.push({ k: "cat:" + c, t: c }); });
+    if (items.length < 2) return;
+    items.forEach(function(it){
+      chips.append(el("button", {
+        class: "chip" + (state.filter === it.k ? " on" : ""), type: "button", text: it.t,
+        onclick: function(){ state.filter = it.k; buildChips(); render(); observe(); }
+      }));
+    });
+  }
+
+  function filtered(){
+    var f = state.filter;
+    return state.all.filter(function(p){
+      if (f === "all") return true;
+      if (f === "fav") return !!p.favorite;
+      return (p.category || "Autres") === f.slice(4);
+    });
+  }
+
+  function card(p, list, i){
+    var thumbSrc = p.thumb || (p.kind === "image" ? p.file : null);
+    var inner;
+    if (thumbSrc){
+      inner = el("img", { class: "thumb", src: url(thumbSrc), alt: p.title || "Projet d'architecture", loading: "lazy" });
+    } else {
+      inner = el("div", { class: "pdfcard" });
+      inner.innerHTML = PDF_ICON + "<b>PDF</b>";
+    }
+    var tag = el("div", { class: "tag" });
+    if (p.favorite) tag.append(el("span", { class: "badge", title: "Favori", text: "⭐" }));
+    if (p.featured) tag.append(el("span", { class: "badge", title: "À la une", text: "✦" }));
+    if (p.kind === "pdf") tag.append(el("span", { class: "badge pdf", text: "PDF" }));
+    var node = el("article", { class: "card", tabindex: "0", role: "button", "aria-label": p.title || "Ouvrir le projet",
+      onclick: function(){ openLb(list, i); },
+      onkeydown: function(e){ if (e.key === "Enter" || e.key === " "){ e.preventDefault(); openLb(list, i); } } },
+      inner, tag);
+    if (p.title || meta(p)){
+      var cap = el("div", { class: "cap" });
+      if (p.title) cap.append(el("strong", { text: p.title }));
+      if (meta(p)) cap.append(el("span", { text: meta(p) }));
+      node.append(cap);
+    }
+    return node;
+  }
+
+  function render(){
+    var grid = $("#grid");
+    grid.textContent = "";
+    var list = filtered();
+    state.list = list;
+    list.forEach(function(p, i){ grid.append(card(p, list, i)); });
+    var n = state.all.length;
+    $("#count").textContent = n ? (n + (n > 1 ? " réalisations" : " réalisation")) : "";
+    var empty = $("#empty");
+    empty.hidden = list.length > 0;
+    if (!list.length) $("#empty-text").textContent = n ? "Aucun projet dans cette catégorie." : "Les projets arrivent très bientôt.";
+  }
+
+  function observe(){
+    var cards = document.querySelectorAll(".card:not(.in)");
+    if (!("IntersectionObserver" in window)){ cards.forEach(function(c){ c.classList.add("in"); }); return; }
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "60px" });
+    cards.forEach(function(c){ io.observe(c); });
+    setTimeout(function(){ cards.forEach(function(c){ c.classList.add("in"); }); }, 2500); /* securite : jamais de carte invisible */
+  }
+
+  /* ---------- Visionneuse ---------- */
+  var lb = $("#lb"), stage = $("#lb-stage"), foot = $("#lb-foot");
+  function openLb(list, i){
+    state.list = list; state.idx = i;
+    lb.classList.add("open");
+    document.body.style.overflow = "hidden";
+    showLb();
+  }
+  function closeLb(){
+    lb.classList.remove("open");
+    document.body.style.overflow = "";
+    stage.textContent = "";
+  }
+  function showLb(){
+    var p = state.list[state.idx];
+    if (!p) return;
+    stage.textContent = "";
+    foot.textContent = "";
+    $("#lb-count").textContent = (state.idx + 1) + " / " + state.list.length;
+    if (p.kind === "pdf"){
+      stage.append(el("iframe", { src: url(p.file), title: p.title || "Document PDF" }));
+    } else {
+      stage.append(el("img", { src: url(p.file), alt: p.title || "Projet d'architecture" }));
+    }
+    if (p.title) foot.append(el("h3", { text: p.title }));
+    if (meta(p)) foot.append(el("div", { class: "meta", text: meta(p) }));
+    if (p.description) foot.append(el("p", { class: "desc", text: p.description }));
+    if (p.kind === "pdf") foot.append(el("a", { class: "btn primary", href: url(p.file), target: "_blank", rel: "noopener", text: "Ouvrir le PDF dans un nouvel onglet" }));
+    var multi = state.list.length > 1;
+    $("#lb-prev").style.visibility = multi ? "visible" : "hidden";
+    $("#lb-next").style.visibility = multi ? "visible" : "hidden";
+  }
+  function step(d){
+    var n = state.list.length;
+    if (n < 2) return;
+    state.idx = (state.idx + d + n) % n;
+    showLb();
+  }
+  $("#lb-close").addEventListener("click", closeLb);
+  $("#lb-prev").addEventListener("click", function(){ step(-1); });
+  $("#lb-next").addEventListener("click", function(){ step(1); });
+  lb.addEventListener("click", function(e){ if (e.target === lb || e.target === stage) closeLb(); });
+  document.addEventListener("keydown", function(e){
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLb();
+    else if (e.key === "ArrowLeft") step(-1);
+    else if (e.key === "ArrowRight") step(1);
+  });
+  var tx = null;
+  lb.addEventListener("touchstart", function(e){ tx = e.changedTouches[0].clientX; }, { passive: true });
+  lb.addEventListener("touchend", function(e){
+    if (tx === null) return;
+    var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 60) step(dx < 0 ? 1 : -1);
+  }, { passive: true });
+
+  load();
+})();
+</script>
+</body>
+</html>
