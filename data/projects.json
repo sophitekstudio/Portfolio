@@ -4,6 +4,12 @@
  },
  "projects": [
   {
+   "id": "8e7a602606",
+   "kind": "image",
+   "file": "projects/8e7a602606.jpg",
+   "thumb": "projects/thumbs/8e7a602606.jpg"
+  },
+  {
    "id": "9274d3ceaf",
    "kind": "image",
    "file": "projects/9274d3ceaf.jpg",
