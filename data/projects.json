@@ -1,0 +1,145 @@
+{
+ "profile": {
+  "photo": "profile/photo-f3f1f796.jpg"
+ },
+ "projects": [
+  {
+   "id": "9274d3ceaf",
+   "kind": "image",
+   "file": "projects/9274d3ceaf.jpg",
+   "thumb": "projects/thumbs/9274d3ceaf.jpg",
+   "category": "Rendus 3D",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "69f45843aa",
+   "kind": "image",
+   "file": "projects/69f45843aa.jpg",
+   "thumb": "projects/thumbs/69f45843aa.jpg",
+   "category": "Rendus 3D",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "b65e3582a1",
+   "kind": "image",
+   "file": "projects/b65e3582a1.jpg",
+   "thumb": "projects/thumbs/b65e3582a1.jpg",
+   "category": "Rendus 3D",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "2f056b6ee7",
+   "kind": "image",
+   "file": "projects/2f056b6ee7.jpg",
+   "thumb": "projects/thumbs/2f056b6ee7.jpg",
+   "category": "Captures d'écran",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "5b9abd5b87",
+   "kind": "image",
+   "file": "projects/5b9abd5b87.jpg",
+   "thumb": "projects/thumbs/5b9abd5b87.jpg",
+   "category": "Captures d'écran",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "5db41ea00f",
+   "kind": "image",
+   "file": "projects/5db41ea00f.jpg",
+   "thumb": "projects/thumbs/5db41ea00f.jpg",
+   "category": "Captures d'écran",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "acb976df58",
+   "kind": "image",
+   "file": "projects/acb976df58.jpg",
+   "thumb": "projects/thumbs/acb976df58.jpg",
+   "category": "Captures d'écran",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "00c7b205b5",
+   "kind": "image",
+   "file": "projects/00c7b205b5.jpg",
+   "thumb": "projects/thumbs/00c7b205b5.jpg",
+   "category": "Captures d'écran",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "ab88c2ad74",
+   "kind": "image",
+   "file": "projects/ab88c2ad74.jpg",
+   "thumb": "projects/thumbs/ab88c2ad74.jpg",
+   "category": "Rendus 3D",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "1630140b7e",
+   "kind": "image",
+   "file": "projects/1630140b7e.jpg",
+   "thumb": "projects/thumbs/1630140b7e.jpg",
+   "category": "Rendus 3D",
+   "year": "2026",
+   "type": "Bureau"
+  },
+  {
+   "id": "48bf1037d6",
+   "kind": "image",
+   "file": "projects/48bf1037d6.jpg",
+   "thumb": "projects/thumbs/48bf1037d6.jpg",
+   "category": "Captures d'écran",
+   "type": "Immeuble"
+  },
+  {
+   "id": "ccf560e0eb",
+   "kind": "image",
+   "file": "projects/ccf560e0eb.jpg",
+   "thumb": "projects/thumbs/ccf560e0eb.jpg",
+   "category": "Rendus 3D",
+   "year": "2026",
+   "type": "Immeuble",
+   "favorite": true,
+   "featured": true
+  },
+  {
+   "id": "2db3d019fc",
+   "kind": "image",
+   "file": "projects/2db3d019fc.jpg",
+   "thumb": "projects/thumbs/2db3d019fc.jpg",
+   "category": "Rendus 3D",
+   "year": "2026",
+   "type": "Immeuble",
+   "favorite": true,
+   "featured": true
+  },
+  {
+   "id": "fd650f38f2",
+   "kind": "image",
+   "file": "projects/fd650f38f2.jpg",
+   "thumb": "projects/thumbs/fd650f38f2.jpg",
+   "title": "façade",
+   "category": "Rendus 3D",
+   "year": "2026",
+   "type": "Immeuble"
+  },
+  {
+   "id": "fe8eb3d90b",
+   "kind": "image",
+   "file": "projects/fe8eb3d90b.jpg",
+   "thumb": "projects/thumbs/fe8eb3d90b.jpg",
+   "category": "Captures d'écran",
+   "type": "Immeuble"
+  }
+ ]
+}
